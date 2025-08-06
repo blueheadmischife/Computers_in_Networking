@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computers in Networking</title>
+    <!-- Google Fonts: Inter for English, Vazirmatn for Persian -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <span data-lang="en">NetCompute</span>
+                <span data-lang="fa" style="display:none;">نت‌کامپیوت</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="#home" class="nav__link active-link" data-lang="en">Home</a><a href="#home" class="nav__link active-link" data-lang="fa" style="display:none;">خانه</a></li>
+                    <li><a href="#about" class="nav__link" data-lang="en">About</a><a href="#about" class="nav__link" data-lang="fa" style="display:none;">درباره ما</a></li>
+                    <li><a href="#applications" class="nav__link" data-lang="en">Applications</a><a href="#applications" class="nav__link" data-lang="fa" style="display:none;">کاربردها</a></li>
+                    <li><a href="#articles" class="nav__link" data-lang="en">Articles</a><a href="#articles" class="nav__link" data-lang="fa" style="display:none;">مقالات</a></li>
+                    <li><a href="#projects" class="nav__link" data-lang="en">Projects</a><a href="#projects" class="nav__link" data-lang="fa" style="display:none;">پروژه‌ها</a></li>
+                    <li><a href="#faq" class="nav__link" data-lang="en">FAQ</a><a href="#faq" class="nav__link" data-lang="fa" style="display:none;">سوالات متداول</a></li>
+                    <li><a href="#contact" class="nav__link" data-lang="en">Contact</a><a href="#contact" class="nav__link" data-lang="fa" style="display:none;">تماس با ما</a></li>
+                </ul>
+            </div>
+
+            <div class="nav__actions">
+                <button id="lang-switcher" class="lang-switcher">🇮🇷 فارسی</button>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <h1 class="hero__title">
+                    <span data-lang="en">Architecting Connectivity: The Core of Modern Networking</span>
+                    <span data-lang="fa" style="display:none;">معماری اتصالات: هسته مرکزی شبکه‌های مدرن</span>
+                </h1>
+                <p class="hero__subtitle">
+                    <span data-lang="en">Exploring the pivotal role of computation in designing, managing, and securing the digital world's communication fabric.</span>
+                    <span data-lang="fa" style="display:none;">کاوشی در نقش محوری محاسبات در طراحی، مدیریت و ایمن‌سازی زیرساخت ارتباطی دنیای دیجیتال.</span>
+                </p>
+                <a href="#about" class="button">
+                    <span data-lang="en">Start Learning</span>
+                    <span data-lang="fa" style="display:none;">یادگیری را شروع کنید</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT SECTION ==================== -->
+        <section class="about section" id="about">
+            <div class="section__container container">
+                <h2 class="section__title" data-lang="en">About This Initiative</h2>
+                <h2 class="section__title" data-lang="fa" style="display:none;">درباره ما</h2>
+                <p class="section__text" data-lang="en">
+                    Welcome to our digital hub dedicated to the intersection of computer science and network engineering. This website serves as an educational resource for students, developers, and technology enthusiasts who wish to delve deeper into how modern computing powers the networks we rely on every day. From the complex algorithms that route our data across the globe in milliseconds to the software that defends against cyber threats, the influence of computers is profound. We aim to demystify these concepts, highlighting the interdisciplinary nature of this field.
+                </p>
+                <p class="section__text" data-lang="fa" style="display:none;">
+                    به مرکز دیجیتال ما، مختص به نقطه تلاقی علوم کامپیوتر و مهندسی شبکه، خوش آمدید. این وب‌سایت به عنوان یک منبع آموزشی برای دانشجویان، توسعه‌دهندگان و علاقه‌مندان به فناوری طراحی شده است که مایلند درک عمیق‌تری از نقش محاسبات مدرن در شبکه‌هایی که روزانه به آن‌ها متکی هستیم، به دست آورند. از الگوریتم‌های پیچیده‌ای که داده‌های ما را در چند میلی‌ثانیه در سراسر جهان مسیریابی می‌کنند تا نرم‌افزارهایی که از ما در برابر تهدیدات سایبری دفاع می‌کنند، تأثیر کامپیوترها بسیار عمیق و گسترده است. هدف ما ابهام‌زدایی از این مفاهیم و تأکید بر ماهیت میان‌رشته‌ای این حوزه است.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== APPLICATIONS SECTION ==================== -->
+        <section class="applications section" id="applications">
+            <div class="section__container container">
+                <h2 class="section__title" data-lang="en">Real-World Applications</h2>
+                <h2 class="section__title" data-lang="fa" style="display:none;">کاربردهای دنیای واقعی</h2>
+                <p class="section__subtitle" data-lang="en">Computers are not just connected to networks; they actively build, manage, and secure them.</p>
+                <p class="section__subtitle" data-lang="fa" style="display:none;">کامپیوترها تنها به شبکه‌ها متصل نیستند؛ بلکه فعالانه آن‌ها را می‌سازند، مدیریت و ایمن می‌کنند.</p>
+
+                <div class="app__grid">
+                    <!-- App 1 -->
+                    <div class="app__card">
+                        <i class="fas fa-shield-halved app__icon"></i>
+                        <h3 class="app__title" data-lang="en">Network Security</h3>
+                        <h3 class="app__title" data-lang="fa" style="display:none;">امنیت شبکه</h3>
+                        <p class="app__text" data-lang="en">Executing logic for firewalls, IDS, and encryption protocols to identify and mitigate threats.</p>
+                        <p class="app__text" data-lang="fa" style="display:none;">اجرای منطق برای فایروال‌ها، سیستم‌های تشخیص نفوذ و پروتکل‌های رمزنگاری برای شناسایی و خنثی‌سازی تهدیدات.</p>
+                    </div>
+                    <!-- App 2 -->
+                    <div class="app__card">
+                        <i class="fas fa-server app__icon"></i>
+                        <h3 class="app__title" data-lang="en">Server Management</h3>
+                        <h3 class="app__title" data-lang="fa" style="display:none;">مدیریت سرور</h3>
+                        <p class="app__text" data-lang="en">Automating server provisioning, configuration, and load balancing for high availability.</p>
+                        <p class="app__text" data-lang="fa" style="display:none;">اتوماسیون تخصیص منابع سرور، پیکربندی و توزیع بار برای دسترسی‌پذیری بالا.</p>
+                    </div>
+                    <!-- App 3 -->
+                    <div class="app__card">
+                        <i class="fas fa-cubes app__icon"></i>
+                        <h3 class="app__title" data-lang="en">Virtualization</h3>
+                        <h3 class="app__title" data-lang="fa" style="display:none;">مجازی‌سازی</h3>
+                        <p class="app__text" data-lang="en">Running network functions like routing and firewalls as flexible software instances (NFV).</p>
+                        <p class="app__text" data-lang="fa" style="display:none;">اجرای توابع شبکه مانند مسیریابی و فایروال به عنوان نمونه‌های نرم‌افزاری انعطاف‌پذیر (NFV).</p>
+                    </div>
+                    <!-- App 4 -->
+                    <div class="app__card">
+                        <i class="fas fa-chart-line app__icon"></i>
+                        <h3 class="app__title" data-lang="en">Network Monitoring</h3>
+                        <h3 class="app__title" data-lang="fa" style="display:none;">پایش شبکه</h3>
+                        <p class="app__text" data-lang="en">Continuously monitoring network health, latency, and throughput to optimize performance.</p>
+                        <p class="app__text" data-lang="fa" style="display:none;">پایش مداوم سلامت شبکه، تأخیر و توان عملیاتی برای بهینه‌سازی عملکرد.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ARTICLES SECTION ==================== -->
+        <section class="articles section" id="articles">
+            <div class="section__container container">
+                <h2 class="section__title" data-lang="en">Articles & Resources</h2>
+                <h2 class="section__title" data-lang="fa" style="display:none;">مقالات و منابع</h2>
+                <div class="article__grid">
+                    <!-- Article 1 -->
+                    <div class="article__card">
+                        <h3 class="article__title" data-lang="en">A Deep Dive into SDN</h3>
+                        <h3 class="article__title" data-lang="fa" style="display:none;">نگاهی عمیق به SDN</h3>
+                        <p class="article__text" data-lang="en">Exploring the architecture of Software-Defined Networking.</p>
+                        <p class="article__text" data-lang="fa" style="display:none;">بررسی معماری شبکه‌های نرم‌افزار-محور.</p>
+                        <div class="article__links">
+                            <a href="#" class="article__link"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a href="#" class="article__link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                    <!-- Article 2 -->
+                    <div class="article__card">
+                        <h3 class="article__title" data-lang="en">Containerized Network Functions</h3>
+                        <h3 class="article__title" data-lang="fa" style="display:none;">توابع شبکه کانتینری‌شده</h3>
+                        <p class="article__text" data-lang="en">A performance analysis of running network services in containers.</p>
+                        <p class="article__text" data-lang="fa" style="display:none;">تحلیل عملکرد اجرای سرویس‌های شبکه در کانتینرها.</p>
+                        <div class="article__links">
+                            <a href="#" class="article__link"><i class="fas fa-file-pdf"></i> PDF</a>
+                        </div>
+                    </div>
+                    <!-- Article 3 -->
+                    <div class="article__card">
+                        <h3 class="article__title" data-lang="en">ML in Network Maintenance</h3>
+                        <h3 class="article__title" data-lang="fa" style="display:none;">یادگیری ماشین در نگهداری شبکه</h3>
+                        <p class="article__text" data-lang="en">How ML algorithms can predict component failures and degradation.</p>
+                        <p class="article__text" data-lang="fa" style="display:none;">چگونه الگوریتم‌های یادگیری ماشین می‌توانند خرابی قطعات را پیش‌بینی کنند.</p>
+                        <div class="article__links">
+                            <a href="#" class="article__link"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a href="#" class="article__link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS SECTION ==================== -->
+        <section class="projects section" id="projects">
+            <div class="section__container container">
+                <h2 class="section__title" data-lang="en">Featured Projects</h2>
+                <h2 class="section__title" data-lang="fa" style="display:none;">پروژه‌های منتخب</h2>
+                <div class="project__grid">
+                    <!-- Project 1 -->
+                    <div class="project__card">
+                        <h3 class="project__title" data-lang="en">PyNetMon</h3>
+                        <h3 class="project__title" data-lang="fa" style="display:none;">PyNetMon</h3>
+                        <p class="project__text" data-lang="en">A lightweight, open-source tool built with Python for monitoring network latency, packet loss, and device availability.</p>
+                        <p class="project__text" data-lang="fa" style="display:none;">یک ابزار متن‌باز و سبک که با پایتون برای پایش تأخیر شبکه، گم شدن بسته‌ها و در دسترس بودن دستگاه‌ها ساخته شده است.</p>
+                        <a href="#" class="button button--flex">
+                            <span data-lang="en">View on GitHub</span>
+                            <span data-lang="fa" style="display:none;">مشاهده در گیت‌هاب</span>
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project__card">
+                        <h3 class="project__title" data-lang="en">V-Router</h3>
+                        <h3 class="project__title" data-lang="fa" style="display:none;">V-Router</h3>
+                        <p class="project__text" data-lang="en">An educational project implementing a basic IP router in the Go programming language. It demonstrates core routing principles.</p>
+                        <p class="project__text" data-lang="fa" style="display:none;">یک پروژه آموزشی برای پیاده‌سازی یک روتر IP پایه با زبان برنامه‌نویسی Go که اصول اساسی مسیریابی را نمایش می‌دهد.</p>
+                        <a href="#" class="button button--flex">
+                             <span data-lang="en">View on GitHub</span>
+                             <span data-lang="fa" style="display:none;">مشاهده در گیت‌هاب</span>
+                             <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== FAQ SECTION ==================== -->
+        <section class="faq section" id="faq">
+            <div class="section__container container">
+                <h2 class="section__title" data-lang="en">Frequently Asked Questions</h2>
+                <h2 class="section__title" data-lang="fa" style="display:none;">سوالات متداول</h2>
+                <div class="faq__container">
+                    <!-- FAQ 1 -->
+                    <div class="faq__item">
+                        <div class="faq__header">
+                            <h3 class="faq__question" data-lang="en">What is the difference between a router and a switch?</h3>
+                            <h3 class="faq__question" data-lang="fa" style="display:none;">تفاوت روتر و سوئیچ چیست؟</h3>
+                            <i class="fas fa-chevron-down faq__icon"></i>
+                        </div>
+                        <div class="faq__content">
+                            <p data-lang="en">A switch operates at Layer 2 (Data Link Layer), using MAC addresses to forward frames within a local network. A router operates at Layer 3 (Network Layer), using IP addresses to forward packets between different networks.</p>
+                            <p data-lang="fa" style="display:none;">سوئیچ در لایه ۲ (لایه پیوند داده) کار می‌کند و از آدرس‌های MAC برای ارسال فریم‌ها در یک شبکه محلی استفاده می‌کند. روتر در لایه ۳ (لایه شبکه) کار می‌کند و با استفاده از آدرس‌های IP، بسته‌ها را بین شبکه‌های مختلف هدایت می‌کند.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="faq__item">
+                        <div class="faq__header">
+                            <h3 class="faq__question" data-lang="en">Why is virtualization so important in modern networking?</h3>
+                            <h3 class="faq__question" data-lang="fa" style="display:none;">چرا مجازی‌سازی در شبکه‌های مدرن اینقدر اهمیت دارد؟</h3>
+                            <i class="fas fa-chevron-down faq__icon"></i>
+                        </div>
+                        <div class="faq__content">
+                            <p data-lang="en">Virtualization decouples network functions from specific hardware. This allows for rapid deployment, scalability, and cost savings. Instead of buying a new physical firewall, a company can deploy a virtual firewall on an existing server in minutes.</p>
+                            <p data-lang="fa" style="display:none;">مجازی‌سازی، توابع شبکه را از سخت‌افزار خاص جدا می‌کند. این امر امکان استقرار سریع، مقیاس‌پذیری و صرفه‌جویی در هزینه‌ها را فراهم می‌آورد. به جای خرید یک فایروال فیزیکی جدید، یک شرکت می‌تواند یک فایروال مجازی را در چند دقیقه بر روی سرور موجود خود راه‌اندازی کند.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="faq__item">
+                        <div class="faq__header">
+                            <h3 class="faq__question" data-lang="en">What is meant by the "control plane" and "data plane"?</h3>
+                            <h3 class="faq__question" data-lang="fa" style="display:none;">منظور از «صفحه کنترل» و «صفحه داده» چیست؟</h3>
+                            <i class="fas fa-chevron-down faq__icon"></i>
+                        </div>
+                        <div class="faq__content">
+                            <p data-lang="en">The control plane is the "brain" of a network device; it makes decisions about where traffic should go. The data plane is the "muscle"; it executes the control plane's decisions by actually forwarding the packets.</p>
+                            <p data-lang="fa" style="display:none;">صفحه کنترل به مثابه «مغز» یک دستگاه شبکه است؛ این بخش تصمیم می‌گیرد که ترافیک به کجا باید برود. صفحه داده به مثابه «عضلات» عمل می‌کند؛ این بخش با ارسال بسته‌ها به مقصد نهایی، تصمیمات صفحه کنترل را اجرا می‌کند.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT SECTION ==================== -->
+        <section class="contact section" id="contact">
+            <div class="section__container container">
+                <h2 class="section__title" data-lang="en">Get In Touch</h2>
+                <h2 class="section__title" data-lang="fa" style="display:none;">تماس با ما</h2>
+                <div class="contact__container">
+                    <form action="" class="contact__form">
+                        <div class="contact__input">
+                            <label for="name" class="contact__label" data-lang="en">Name</label>
+                            <label for="name" class="contact__label" data-lang="fa" style="display:none;">نام</label>
+                            <input type="text" id="name" class="contact__field">
+                        </div>
+                        <div class="contact__input">
+                            <label for="email" class="contact__label" data-lang="en">Email</label>
+                            <label for="email" class="contact__label" data-lang="fa" style="display:none;">ایمیل</label>
+                            <input type="email" id="email" class="contact__field">
+                        </div>
+                        <div class="contact__input">
+                            <label for="message" class="contact__label" data-lang="en">Message</label>
+                            <label for="message" class="contact__label" data-lang="fa" style="display:none;">پیام شما</label>
+                            <textarea id="message" class="contact__field"></textarea>
+                        </div>
+                        <button type="submit" class="button">
+                            <span data-lang="en">Send Message</span>
+                            <span data-lang="fa" style="display:none;">ارسال پیام</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <p class="footer__copy">
+                <span data-lang="en">© 2025 NetCompute. All Rights Reserved.</span>
+                <span data-lang="fa" style="display:none;">© 2025 نت‌کامپیوت. تمامی حقوق محفوظ است.</span>
+            </p>
+            <div class="footer__socials">
+                <a href="#" class="footer__social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="footer__social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="footer__social-link"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
